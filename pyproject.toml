@@ -1,0 +1,15 @@
+[project]
+name = "general-scraper"
+version = "0.1.0"
+description = "API para scrapear posts de Facebook y otras plataformas"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.34.0",
+    "requests>=2.32.0",
+    "beautifulsoup4>=4.12.0",
+]
+
+[project.optional-dependencies]
+fbscraper = ["facebook-scraper>=0.2.59", "lxml-html-clean>=0.2.0"]

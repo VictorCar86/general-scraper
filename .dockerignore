@@ -1,0 +1,10 @@
+.venv/
+.git/
+__pycache__/
+*.pyc
+.eggs/
+dist/
+*.egg-info/
+README.md
+.env
+.env.example
